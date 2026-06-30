@@ -18,7 +18,6 @@
     --max-width: 375px;
     margin-inline: auto;
     width: min(var(--max-width), 100% - var(--px-lg) * 2 );
-    border: solid pink;
 }
 
 .desktop-only { 
@@ -29,6 +28,27 @@
     display: grid;
     gap: 1.5rem;
 }
+
+.flex {
+    display: flex;
+}
+
+.items-center { 
+    align-items: center;
+}
+
+.grid {
+    display: grid;
+}
+
+.gap-1 {
+    gap: 1rem;
+}
+
+.gap-1\.5 {
+    gap: 1.5rem;
+}
+
 
 @media (width >= 80em) {
     .container {
