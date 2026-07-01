@@ -24,7 +24,7 @@
     display: none;
 }
 
-.even-colunns {
+.even-columns {
     display: grid;
     gap: 1.5rem;
 }
@@ -59,7 +59,7 @@
         display: initial;
     }
 
-    .even-colunns {
+    .even-columns {
        grid-auto-flow: column;
        grid-auto-columns: 1fr;
     }

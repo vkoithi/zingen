@@ -1,7 +1,7 @@
 .btn {
     --btn-bg-color: var(--text-color-primary);
     --btn-color: var(--bg-color);
-    border: 0;
+    border: 1px;
 
     background-color: transparent;
 
@@ -53,15 +53,15 @@
         content: "";
         position: absolute;
         border: inherit;
-        inset: 1.5px;
+        border-radius: .5rem;
+        inset: 1px;
         background-color: var(--bg-color);
     }
-
 
     &::after {
         content: attr(aria-label);
         background: var(--btn-bg-color);
-        --webkit-background-clip: text;
+       -webkit-background-clip: text;
         background-clip: text;
         color: transparent;
         position: relative;
